@@ -25,7 +25,8 @@ Bildverarbeitung, PDF-Erzeugung, Offline-Fähigkeit und Datenschutz müssen
 vollständig im Browser zusammenspielen, ohne Server.
 
 Ein erster Anlauf verfolgte dieselbe Projektvision klassisch iterativ mit
-KI-Unterstützung, ausgehend vom Code statt von einer Spezifikation. Die
+KI-Unterstützung, ausgehend vom Code statt von einer Spezifikation. Oft auch 
+als [Vibe-Coding](https://de.wikipedia.org/wiki/Vibe-Coding) bezeichnet. Die
 automatische Umwandlung eines Fotos in einen sauberen Scan erreichte dabei das
 Ziel nicht. Dieser Stand ist im Branch
 [`backup/opencv-stand-2026-10-14`](https://github.com/alexanderweigelt/ScannerPWA/tree/backup/opencv-stand-2026-10-14)
